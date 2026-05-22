@@ -1,0 +1,17 @@
+export const paragraphs = [
+  "The quick brown fox jumps over the lazy dog near the river bank where children play every afternoon.",
+  "Programming is the art of telling another human what one wants the computer to do in a precise way.",
+  "Success is not final, failure is not fatal, it is the courage to continue that counts in the end.",
+  "The only way to do great work is to love what you do and never stop learning new things every day.",
+  "In the middle of every difficulty lies opportunity waiting to be discovered by those who persist.",
+  "Technology is best when it brings people together and helps them communicate across great distances.",
+  "The journey of a thousand miles begins with a single step taken in the right direction with confidence.",
+  "Creativity is intelligence having fun with problems that seem difficult at first glance to most people.",
+  "Do not watch the clock, do what it does and keep going forward no matter what obstacles appear.",
+  "The future belongs to those who believe in the beauty of their dreams and work hard to achieve them.",
+  "Science is not only a disciple of reason but also one of romance and passion in equal measures.",
+  "Music gives a soul to the universe, wings to the mind, flight to the imagination, and life to everything.",
+  "Reading is to the mind what exercise is to the body, keeping both sharp and ready for any challenge.",
+  "To be yourself in a world that is constantly trying to make you something else is a great achievement.",
+  "Real courage is when you know you are licked before you begin but you begin anyway and see it through.",
+];
